@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a:hover {
+  color: #ffc107 !important;
+  transition: color 0.3s ease;
+}
+
+/* انیمیشن شناور کارت محصول */
+div[data-hover] {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+div[data-hover]:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(13, 110, 253, 0.3);
+}
+
+/* انیمیشن دکمه ها */
+button {
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #ffc107 !important;
+  color: #000 !important;
+}
